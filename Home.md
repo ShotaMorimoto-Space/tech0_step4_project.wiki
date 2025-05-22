@@ -5,3 +5,5 @@ https://docs.google.com/spreadsheets/d/1b2QCZSemVTwPrxx7NbzLQaRYGbR9yUpI/edit?pl
 ## ファイル置き場
 https://drive.google.com/drive/folders/1wXQfDe2JjSLYB0ubNyEeFP9lLVq7ii57?usp=sharing
 
+## Meeting用URL(Google meet）
+https://meet.google.com/ybn-cnhy-vmj?authuser=0
