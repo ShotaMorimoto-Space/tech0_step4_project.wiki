@@ -7,3 +7,6 @@ https://drive.google.com/drive/folders/1wXQfDe2JjSLYB0ubNyEeFP9lLVq7ii57?usp=sha
 
 ## Meeting用URL(Google meet）
 https://meet.google.com/ybn-cnhy-vmj?authuser=0
+
+## アライメントNotebookLM
+https://notebooklm.google.com/notebook/009bbf3a-7c13-4c38-9f4d-ffff0f063f11/audio
