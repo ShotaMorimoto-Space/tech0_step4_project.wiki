@@ -15,8 +15,8 @@
 > やったこと：前回講義のFBを踏まえたプロジェクトの方向性の再確認。
 > ライトに相談できる環境の提供が良いのではないか？
 > ゴルコースなどではなく、ゴルフシミュレーションもできる施設でのマッチングをターゲットにしてみていいのではないか？
-> We work：https://wework.co.jp/events/page/2?category=
-> ENISHI：https://www.enishi.club/
+* > We work：https://wework.co.jp/events/page/2?category=
+* > ENISHI：https://www.enishi.club/
 > のように、イベントやターゲットを絞った会員同士のコミュニケーションを促す場を提供するものにしてはどうか
 > できなかったこと：RFP作成のための詳細確定。なので宿題で次回MTにそれぞれ持ち寄る。
 
